@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+<style id="kd-revise-css">
+/* 局部修改追加 */
+#cases .cases__selector .case-thumb { height: 96px; }
+#cases .cases__selector .case-thumb__img { position: absolute; inset: 0; background-size: cover; background-position: center; }
+#cases .cases__selector .case-thumb::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,13,24,.18) 0%, rgba(8,13,24,.72) 100%); pointer-events: none; }
+#cases .cases__selector .case-thumb__label { position: relative; z-index: 1; padding: 0 14px 12px; font-family: var(--font-display); font-size: 13px; font-weight: 600; }
+
+/* Focused on Real Scenarios: one dedicated photographic backdrop per record */
+#solutions .story__bg,
+#solutions .story__frame-img { background-size: cover; background-position: center; }
+</style>
+<title>KuaiDian Builder — Build Smarter Worlds with Data + AI</title>
+<meta data-kd-managed="kd-settings" name="description" content="KuaiDian Builder delivers AI-native website creation, modular data platforms and intelligent digital experiences for government and enterprise.">
+<meta data-kd-managed="kd-settings" property="og:title" content="KuaiDian Builder — Build Smarter Worlds with Data + AI">
+<meta data-kd-managed="kd-settings" property="og:description" content="KuaiDian Builder delivers AI-native website creation, modular data platforms and intelligent digital experiences for government and enterprise.">
+<meta data-kd-managed="kd-settings" property="og:site_name" content="KuaiDian Builder — Build Smarter Worlds with Data + AI">
+<meta data-kd-managed="kd-settings" property="og:type" content="website">
+<link data-kd-managed="kd-settings" rel="canonical" href="https://jack-min-bot.github.io/site-myag6gtv/">
+<meta data-kd-managed="kd-settings" property="og:url" content="https://jack-min-bot.github.io/site-myag6gtv/">
+<script type="application/ld+json" data-kd-managed="kd-settings">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"快点建站（极致）","description":"KuaiDian Builder delivers AI-native website creation, modular data platforms and intelligent digital experiences for government and enterprise.","url":"https://jack-min-bot.github.io/site-myag6gtv/"},{"@type":"WebSite","name":"KuaiDian Builder — Build Smarter Worlds with Data + AI","inLanguage":"en","description":"KuaiDian Builder delivers AI-native website creation, modular data platforms and intelligent digital experiences for government and enterprise.","url":"https://jack-min-bot.github.io/site-myag6gtv/"}]}</script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="KuaiDian Builder home">
+        <span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand__text">KUAIDIAN<span class="brand__light">Builder</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <div class="nav-item has-mega" data-mega="products">
+          <a href="#products" data-i18n="navProducts">Products</a>
+          <button class="nav-caret" type="button" aria-label="Toggle product menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="nav-item has-mega" data-mega="solutions">
+          <a href="#solutions" data-i18n="navSolutions">Solutions</a>
+          <button class="nav-caret" type="button" aria-label="Toggle solution menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <a class="nav-item" href="#cases" data-i18n="navCases">Cases</a>
+        <a class="nav-item" href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+        <a class="nav-item" href="#about" data-i18n="navAbout">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" type="button" aria-label="Search" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        </button>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch to Chinese">中文</button>
+        <button class="btn btn--accent header-cta" type="button" data-open-consult data-i18n="consultNow">Consult Now</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop mega menu -->
+    <div class="mega-panel" id="megaPanel" aria-hidden="true">
+      <div class="mega-panel__inner">
+        <div class="mega-col" data-mega-content="products">
+          <p class="mega-label" data-i18n="megaPlatform">Data Platform</p>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pStudio">Kuaidian Site Studio</strong><span data-i18n="pStudioDesc">AI-native visual site builder</span></a>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pModel">Kuaidian Content LLM</strong><span data-i18n="pModelDesc">Domain model for content &amp; data structuring</span></a>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pDataOS">Data OS</strong><span data-i18n="pDataOSDesc">Full-lifecycle content &amp; data management</span></a>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pMaster">Master Data System</strong><span data-i18n="pMasterDesc">Enterprise content standards &amp; governance</span></a>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pResource">Resource Service System</strong><span data-i18n="pResourceDesc">Asset catalog &amp; service delivery</span></a>
+          <a href="#products" data-product-jump="platform"><strong data-i18n="pMetrics">Metrics System</strong><span data-i18n="pMetricsDesc">Unified KPI framework &amp; measurement</span></a>
+        </div>
+        <div class="mega-col" data-mega-content="products">
+          <p class="mega-label" data-i18n="megaApps">Intelligent Applications</p>
+          <a href="#products" data-product-jump="apps"><strong data-i18n="pAppBuilder">Intelligent App Builder</strong><span data-i18n="pAppBuilderDesc">Rapid application assembly &amp; extension</span></a>
+          <a href="#products" data-product-jump="apps"><strong data-i18n="pSearch">AI Search Insight</strong><span data-i18n="pSearchDesc">Trusted GEO visibility &amp; optimization</span></a>
+          <a href="#products" data-product-jump="apps"><strong data-i18n="pMirror">AI Mirror</strong><span data-i18n="pMirrorDesc">Brand data &amp; communication analytics</span></a>
+          <a href="#products" data-product-jump="apps"><strong data-i18n="pMeta">AI Meta-Site</strong><span data-i18n="pMetaDesc">AI-ready website transformation</span></a>
+        </div>
+        <div class="mega-col" data-mega-content="solutions">
+          <p class="mega-label" data-i18n="megaGeneral">General Solutions</p>
+          <a href="#capabilities"><strong data-i18n="cap1Title">LLM &amp; Agents</strong><span data-i18n="cap1Desc">Model integration &amp; agent orchestration</span></a>
+          <a href="#capabilities"><strong data-i18n="cap2Title">AI Data Governance</strong><span data-i18n="cap2Desc">AI-driven end-to-end data quality</span></a>
+          <a href="#capabilities"><strong data-i18n="cap3Title">Intelligent Analysis &amp; Decisions</strong><span data-i18n="cap3Desc">Metrics-led insight and judgment</span></a>
+          <a href="#capabilities"><strong data-i18n="cap4Title">Data Elements</strong><span data-i18n="cap4Desc">High-quality dataset building &amp; operations</span></a>
+        </div>
+        <div class="mega-col" data-mega-content="solutions">
+          <p class="mega-label" data-i18n="megaScenarios">Scenario Solutions</p>
+          <a href="#capabilities"><strong data-i18n="sGov">Government &amp; Public Sector</strong><span data-i18n="sGovDesc">City operations &amp; public service portals</span></a>
+          <a href="#capabilities"><strong data-i18n="sEmergency">Emergency Management</strong><span data-i18n="sEmergencyDesc">End-to-end command &amp; response systems</span></a>
+          <a href="#capabilities"><strong data-i18n="sSafety">Public Safety</strong><span data-i18n="sSafetyDesc">Multi-source fusion &amp; intelligent analysis</span></a>
+          <a href="#capabilities"><strong data-i18n="sEnterprise">Enterprise &amp; Industry Growth</strong><span data-i18n="sEnterpriseDesc">SOE oversight &amp; AI brand growth</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile navigation -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#products" data-i18n="navProducts">Products</a>
+        <a href="#solutions" data-i18n="navSolutions">Solutions</a>
+        <a href="#cases" data-i18n="navCases">Cases</a>
+        <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+        <a href="#about" data-i18n="navAbout">About Us</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <button class="btn btn--accent mobile-cta" type="button" data-open-consult data-i18n="consultNow">Consult Now</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero" data-nav-section>
+      <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__center">
+          <p class="hero__eyebrow" data-i18n="heroEyebrow">KUAIDIAN BUILDER · ENTERPRISE WEB INTELLIGENCE</p>
+          <h1 data-i18n-html="heroTitle">Build Smarter Worlds with <em>Data + AI</em></h1>
+          <p class="hero__sub" data-i18n="heroSub">A unified platform for rapid site creation, intelligent content operations and enterprise-grade digital experiences.</p>
+        </div>
+
+        <div class="hero__cards">
+          <a href="#products" class="glass-card reveal">
+            <span class="glass-card__index">01</span>
+            <h3 data-i18n="heroCard1Title">Explore Products</h3>
+            <p data-i18n="heroCard1Desc">From modular site building to intelligent applications, a complete Data + AI product matrix.</p>
+            <span class="glass-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#solutions" class="glass-card reveal">
+            <span class="glass-card__index">02</span>
+            <h3 data-i18n="heroCard2Title">Focus on Scenarios</h3>
+            <p data-i18n="heroCard2Desc">For government, industry and brand growth, solutions shaped around real operational needs.</p>
+            <span class="glass-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#ecosystem" class="glass-card reveal">
+            <span class="glass-card__index">03</span>
+            <h3 data-i18n="heroCard3Title">Partner with Us</h3>
+            <p data-i18n="heroCard3Desc">Collaborate across technology, product and market to build the next generation of web experiences.</p>
+            <span class="glass-card__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ================= BRAND STATEMENT / COUNTERS ================= -->
+    <section class="statement" id="statement" data-nav-section>
+      <div class="container">
+        <div class="statement__grid">
+          <div class="statement__lead reveal">
+            <p class="eyebrow" data-i18n="statementEyebrow">WHO WE ARE</p>
+            <h2 data-i18n-html="statementTitle">KuaiDian Builder — <em>web infrastructure</em> engineered for the AI era.</h2>
+          </div>
+          <div class="statement__body reveal">
+            <p data-i18n="statementBody">We combine visual site building, unified data governance and domain-specific agents in one coherent stack. Teams launch faster, govern content with confidence and turn every digital touchpoint into a source of measurable intelligence.</p>
+          </div>
+        </div>
+        <div class="metrics-strip reveal">
+          <div class="metric"><span class="metric__num" data-count="12">12</span><span class="metric__label" data-i18n="metric1">Product modules</span></div>
+          <div class="metric"><span class="metric__num" data-count="8">8</span><span class="metric__label" data-i18n="metric2">Industry scenarios</span></div>
+          <div class="metric"><span class="metric__num" data-count="4">4</span><span class="metric__label" data-i18n="metric3">Core capability layers</span></div>
+          <div class="metric"><span class="metric__num" data-count="100" data-suffix="%">100%</span><span class="metric__label" data-i18n="metric4">Modular architecture</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT MATRIX ================= -->
+    <section class="products" id="products" data-nav-section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <p class="eyebrow" data-i18n="prodEyebrow">PRODUCT MATRIX</p>
+            <h2 data-i18n-html="prodTitle">From Site Building to <em>Intelligent Decisions</em></h2>
+          </div>
+          <p class="section-head__desc" data-i18n="prodDesc">Explore a connected product family spanning data foundations, AI-native applications and industry-specific intelligence.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Product categories">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-product-tab="all" data-i18n="tabAll">All Products</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-product-tab="platform" data-i18n="tabPlatform">Data Platform</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-product-tab="apps" data-i18n="tabApps">Intelligent Applications</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-product-tab="industry" data-i18n="tabIndustry">Industry Apps</button>
+        </div>
+
+        <!-- Featured asymmetric composition -->
+        <div class="spotlight reveal">
+          <div class="spotlight__media" style="background-image:url('images/studio-workspace.webp')">
+            <div class="spotlight__scrim" aria-hidden="true"></div>
+            <div class="spotlight__caption">
+              <span class="tag tag--light" data-i18n="featuredTag">FLAGSHIP PRODUCT</span>
+              <h3 data-i18n="pStudio">Kuaidian Site Studio</h3>
+              <p data-i18n="spotlightDesc">AI-native visual site creation with multi-agent collaboration, conversational editing and multimodal asset governance — from structure to launch in one workspace.</p>
+              <a href="#contact" class="link-arrow" data-i18n="viewDetails">View Details</a>
+            </div>
+          </div>
+          <div class="spotlight__side">
+            <div class="side-card side-card--dark" style="background-image:url('images/data-center-hall.webp')">
+              <div class="side-card__scrim" aria-hidden="true"></div>
+              <div class="side-card__content">
+                <span class="tag tag--light" data-i18n="sideTag1">FOUNDATION</span>
+                <h4 data-i18n="pDataOS">Data OS</h4>
+                <p data-i18n="sideDesc1">AI-driven full-lifecycle management of content, assets and data.</p>
+              </div>
+            </div>
+            <div class="side-card side-card--light">
+              <span class="tag" data-i18n="sideTag2">EXTENSIBILITY</span>
+              <h4 data-i18n="pAppBuilder">Intelligent App Builder</h4>
+              <p data-i18n="sideDesc2">Compose, extend and deploy data-driven applications without rebuilding the stack.</p>
+              <a href="#contact" class="link-arrow link-arrow--dark" data-i18n="exploreStack">Explore Stack</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filterable product grid -->
+        <div class="product-grid" id="productGrid">
+          <article class="product-card reveal" data-category="platform">
+            <span class="product-card__num">01</span>
+            <h3 data-i18n="pModel">Kuaidian Content LLM</h3>
+            <p data-i18n="pModelDesc">Domain model for content &amp; data structuring</p>
+            <span class="product-card__meta" data-i18n="metaPlatform">Data Platform</span>
+          </article>
+          <article class="product-card reveal" data-category="platform">
+            <span class="product-card__num">02</span>
+            <h3 data-i18n="pMaster">Master Data System</h3>
+            <p data-i18n="pMasterDesc">Enterprise content standards &amp; governance</p>
+            <span class="product-card__meta" data-i18n="metaPlatform">Data Platform</span>
+          </article>
+          <article class="product-card reveal" data-category="platform">
+            <span class="product-card__num">03</span>
+            <h3 data-i18n="pResource">Resource Service System</h3>
+            <p data-i18n="pResourceDesc">Asset catalog &amp; service delivery</p>
+            <span class="product-card__meta" data-i18n="metaPlatform">Data Platform</span>
+          </article>
+          <article class="product-card reveal" data-category="platform">
+            <span class="product-card__num">04</span>
+            <h3 data-i18n="pMetrics">Metrics System</h3>
+            <p data-i18n="pMetricsDesc">Unified KPI framework &amp; measurement</p>
+            <span class="product-card__meta" data-i18n="metaPlatform">Data Platform</span>
+          </article>
+          <article class="product-card reveal" data-category="apps">
+            <span class="product-card__num">05</span>
+            <h3 data-i18n="pSearch">AI Search Insight</h3>
+            <p data-i18n="pSearchDesc">Trusted GEO visibility &amp; optimization</p>
+            <span class="product-card__meta" data-i18n="metaApps">Intelligent Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="apps">
+            <span class="product-card__num">06</span>
+            <h3 data-i18n="pMirror">AI Mirror</h3>
+            <p data-i18n="pMirrorDesc">Brand data &amp; communication analytics</p>
+            <span class="product-card__meta" data-i18n="metaApps">Intelligent Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="apps">
+            <span class="product-card__num">07</span>
+            <h3 data-i18n="pMeta">AI Meta-Site</h3>
+            <p data-i18n="pMetaDesc">AI-ready website transformation</p>
+            <span class="product-card__meta" data-i18n="metaApps">Intelligent Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="industry">
+            <span class="product-card__num">08</span>
+            <h3 data-i18n="pSafety">Smart Security Analytics</h3>
+            <p data-i18n="pSafetyDesc">Risk assessment &amp; multi-source data analysis</p>
+            <span class="product-card__meta" data-i18n="metaIndustry">Industry Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="industry">
+            <span class="product-card__num">09</span>
+            <h3 data-i18n="pEmergency">Smart Emergency Decision</h3>
+            <p data-i18n="pEmergencyDesc">LLM-driven end-to-end command workflows</p>
+            <span class="product-card__meta" data-i18n="metaIndustry">Industry Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="industry">
+            <span class="product-card__num">10</span>
+            <h3 data-i18n="pAudience">Audience Insight System</h3>
+            <p data-i18n="pAudienceDesc">Omnichannel monitoring, alerts &amp; brand risk</p>
+            <span class="product-card__meta" data-i18n="metaIndustry">Industry Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="industry">
+            <span class="product-card__num">11</span>
+            <h3 data-i18n="pPortal">Public Service Portal</h3>
+            <p data-i18n="pPortalDesc">Accessible, unified multi-agency service delivery</p>
+            <span class="product-card__meta" data-i18n="metaIndustry">Industry Apps</span>
+          </article>
+          <article class="product-card reveal" data-category="industry">
+            <span class="product-card__num">12</span>
+            <h3 data-i18n="pBrand">Brand Growth Console</h3>
+            <p data-i18n="pBrandDesc">Full-domain reputation &amp; AI visibility management</p>
+            <span class="product-card__meta" data-i18n="metaIndustry">Industry Apps</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STICKY SCENARIO STORYTELLING (PHOTO BAND) ================= -->
+    <section class="story" id="solutions" data-nav-section>
+      <div class="story__bg" id="storyBg" aria-hidden="true"></div>
+      <div class="story__scrim" aria-hidden="true"></div>
+      <div class="container story__inner">
+        <div class="story__sticky">
+          <div class="story__frame" id="storyPanel" role="tabpanel" aria-live="polite">
+            <div class="story__frame-img" id="storyFrameImg" role="img" aria-label="Scenario image"></div>
+            <div class="story__frame-scrim" aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%);"></div>
+            <div class="story__frame-meta">
+              <span class="story__frame-num" id="storyFrameNum">01</span>
+              <div class="story__frame-text">
+                <span class="story__frame-kicker" id="storyFrameKicker">SCENARIO 01 / 04</span>
+                <p id="storyFrameCaption">General Solutions — Data &amp; AI foundation</p>
+              </div>
+            </div>
+            <div class="story__progress" id="storyProgress" aria-hidden="true">
+              <span class="is-active"></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <p class="story__sticky-note" data-i18n="storyNote">Scroll or select a layer to explore how each capability connects to real delivery.</p>
+        </div>
+
+        <div class="story__chapters">
+          <div class="story__head reveal">
+            <p class="eyebrow eyebrow--light" data-i18n="storyEyebrow">SCENARIO-DRIVEN</p>
+            <h2 data-i18n-html="storyTitle">Focused on Real Scenarios, <em>Delivering Data + AI Value</em></h2>
+            <p data-i18n="storySub">One architecture, adapted to the way public institutions and enterprises actually operate.</p>
+          </div>
+
+          <div class="chapter-list" role="tablist" aria-orientation="vertical" aria-label="Solution layers">
+            <button class="chapter is-active" type="button" role="tab" aria-selected="true" tabindex="0"
+              data-chapter="0"
+              data-image="images/scenario-bg-01-foundation.webp"
+              style="--chapter-bg:url('images/scenario-bg-01-foundation.webp'); --chapter-tint:rgba(10,17,32,.62)"
+              data-caption-en="General Solutions — Data &amp; AI foundation"
+              data-caption-zh="通用解决方案 — Data + AI 统一底座">
+              <span class="chapter__num">01</span>
+              <span class="chapter__body">
+                <span class="chapter__title" data-i18n="ch1Title">General Solutions</span>
+                <span class="chapter__desc" data-i18n="ch1Desc">A shared Data + AI foundation that standardizes content, models, workflows and delivery across every digital channel.</span>
+              </span>
+              <span class="chapter__arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="chapter" type="button" role="tab" aria-selected="false" tabindex="-1"
+              data-chapter="1"
+              data-image="images/scenario-bg-02-agents.webp"
+              style="--chapter-bg:url('images/scenario-bg-02-agents.webp'); --chapter-tint:rgba(18,28,46,.58)"
+              data-caption-en="LLM &amp; Agents — Model integration"
+              data-caption-zh="大模型与智能体 — 模型接入与编排">
+              <span class="chapter__num">02</span>
+              <span class="chapter__body">
+                <span class="chapter__title" data-i18n="ch2Title">LLM &amp; Agents</span>
+                <span class="chapter__desc" data-i18n="ch2Desc">Connect domain models and orchestrate agents for drafting, review, publishing and service response.</span>
+              </span>
+              <span class="chapter__arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="chapter" type="button" role="tab" aria-selected="false" tabindex="-1"
+              data-chapter="2"
+              data-image="images/scenario-bg-03-governance.webp"
+              style="--chapter-bg:url('images/scenario-bg-03-governance.webp'); --chapter-tint:rgba(10,17,32,.60)"
+              data-caption-en="AI Data Governance — End-to-end quality"
+              data-caption-zh="AI 数据治理 — 全链路质量保障">
+              <span class="chapter__num">03</span>
+              <span class="chapter__body">
+                <span class="chapter__title" data-i18n="ch3Title">AI Data Governance</span>
+                <span class="chapter__desc" data-i18n="ch3Desc">Automated standards, lineage and quality checks that keep enterprise content trustworthy at scale.</span>
+              </span>
+              <span class="chapter__arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="chapter" type="button" role="tab" aria-selected="false" tabindex="-1"
+              data-chapter="3"
+              data-image="images/scenario-bg-04-decisions.webp"
+              style="--chapter-bg:url('images/scenario-bg-04-decisions.webp'); --chapter-tint:rgba(18,28,46,.60)"
+              data-caption-en="Intelligent Analysis &amp; Decisions — Metrics-led"
+              data-caption-zh="智能分析与决策 — 指标驱动研判">
+              <span class="chapter__num">04</span>
+              <span class="chapter__body">
+                <span class="chapter__title" data-i18n="ch4Title">Intelligent Analysis &amp; Decisions</span>
+                <span class="chapter__desc" data-i18n="ch4Desc">Unified metrics and real-time signals turn site performance into actionable operational decisions.</span>
+              </span>
+              <span class="chapter__arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAPABILITIES & SCENARIO GROUPS (NEUTRAL) ================= -->
+    <section class="capabilities" id="capabilities" data-nav-section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <p class="eyebrow" data-i18n="capEyebrow">CAPABILITY ARCHITECTURE</p>
+            <h2 data-i18n-html="capTitle">Four Layers, <em>One Connected Stack</em></h2>
+          </div>
+          <p class="section-head__desc" data-i18n="capDesc">From model access to high-quality data assets, every layer is designed to compose with the others.</p>
+        </div>
+
+        <div class="cap-grid">
+          <article class="cap-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2L19 19M19 5l-2.8 2.8M7.8 16.2L5 19"/></svg>
+            <span class="cap-card__num">01</span>
+            <h3 data-i18n="cap1Title">LLM &amp; Agents</h3>
+            <p data-i18n="cap1Desc">Model integration &amp; agent orchestration</p>
+          </article>
+          <article class="cap-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="17" r="2" fill="white"/></svg>
+            <span class="cap-card__num">02</span>
+            <h3 data-i18n="cap2Title">AI Data Governance</h3>
+            <p data-i18n="cap2Desc">AI-driven end-to-end data quality</p>
+          </article>
+          <article class="cap-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 19h18M6 15l4-5 4 3 4-7"/><circle cx="18" cy="6" r="1.5"/></svg>
+            <span class="cap-card__num">03</span>
+            <h3 data-i18n="cap3Title">Intelligent Analysis &amp; Decisions</h3>
+            <p data-i18n="cap3Desc">Metrics-led insight and judgment</p>
+          </article>
+          <article class="cap-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h6v6H4zM14 6h6v6h-6zM4 16h6v4H4zM14 16h6v4h-6z"/></svg>
+            <span class="cap-card__num">04</span>
+            <h3 data-i18n="cap4Title">Data Elements</h3>
+            <p data-i18n="cap4Desc">High-quality dataset building &amp; operations</p>
+          </article>
+        </div>
+
+        <div class="scenario-groups">
+          <div class="scenario-group reveal">
+            <p class="eyebrow" data-i18n="groupGovEyebrow">GOVERNMENT &amp; PUBLIC SECTOR</p>
+            <h3 data-i18n="groupGovTitle">Public value, delivered with clarity</h3>
+            <ul>
+              <li><a href="#cases"><strong data-i18n="sGov">Government &amp; Public Sector</strong><span data-i18n="sGovDesc">City operations &amp; public service portals</span></a></li>
+              <li><a href="#cases"><strong data-i18n="sEmergency">Emergency Management</strong><span data-i18n="sEmergencyDesc">End-to-end command &amp; response systems</span></a></li>
+              <li><a href="#cases"><strong data-i18n="sSafety">Public Safety</strong><span data-i18n="sSafetyDesc">Multi-source fusion &amp; intelligent analysis</span></a></li>
+            </ul>
+          </div>
+          <div class="scenario-group reveal">
+            <p class="eyebrow" data-i18n="groupEntEyebrow">ENTERPRISE &amp; INDUSTRY INTELLIGENCE</p>
+            <h3 data-i18n="groupEntTitle">Scale, governance and growth together</h3>
+            <ul>
+              <li><a href="#cases"><strong data-i18n="sSOE">SOE Digital Transformation</strong><span data-i18n="sSOEDesc">Group-wide oversight &amp; unified reporting</span></a></li>
+              <li><a href="#cases"><strong data-i18n="sBrand">Brand Growth &amp; AI Marketing</strong><span data-i18n="sBrandDesc">Omnichannel reputation &amp; AI visibility</span></a></li>
+              <li><a href="#cases"><strong data-i18n="sGlobal">Global Digital Presence</strong><span data-i18n="sGlobalDesc">Multi-region delivery &amp; localization</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASES (PHOTO BAND + INTERACTIVE SELECTOR) ================= -->
+    <section class="cases" id="cases" data-nav-section>
+      <div class="cases__bg" id="casesBg" style="background-image:url('images/case-ops.webp')" aria-hidden="true"></div>
+      <div class="cases__scrim" aria-hidden="true"></div>
+      <div class="container cases__inner">
+        <div class="cases__main reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="caseEyebrow">RECOMMENDED CASE</p>
+          <h2 id="caseTitle" data-i18n="case1Title">Unified Digital Portal for Multi-Agency Coordination</h2>
+          <p class="cases__desc" id="caseDesc" data-i18n="case1Desc">Fusing multi-source perception with AI agents to build a closed monitoring, early-warning, analysis and command loop — enabling faster, coordinated public service delivery.</p>
+          <div class="cases__stats" id="caseStats">
+            <div><strong>1</strong><span data-i18n="caseStat1">Unified platform</span></div>
+            <div><strong>6</strong><span data-i18n="caseStat2">Service domains</span></div>
+            <div><strong>24/7</strong><span data-i18n="caseStat3">Continuous delivery</span></div>
+          </div>
+          <a href="#contact" class="btn btn--outline-light" data-i18n="learnMore">Learn More</a>
+        </div>
+
+        <div class="cases__selector reveal" role="tablist" aria-label="Featured cases">
+          <button class="case-thumb is-active" type="button" role="tab" aria-selected="true" data-case="0" data-image="images/case-ops.webp">
+            <span class="case-thumb__img" style="background-image:url('images/case-ops.webp')"></span>
+            <span class="case-thumb__label" data-i18n="caseTab1">Public Coordination</span>
+          </button>
+          <button class="case-thumb" type="button" role="tab" aria-selected="false" data-case="1" data-image="images/hq-interior.webp">
+            <span class="case-thumb__img" style="background-image:url('images/hq-interior.webp')"></span>
+            <span class="case-thumb__label" data-i18n="caseTab2">Enterprise Portal</span>
+          </button>
+          <button class="case-thumb" type="button" role="tab" aria-selected="false" data-case="2" data-image="images/ops-center.webp">
+            <span class="case-thumb__img" style="background-image:url('images/ops-center.webp')"></span>
+            <span class="case-thumb__label" data-i18n="caseTab3">City Operations</span>
+          </button>
+          <button class="case-thumb" type="button" role="tab" aria-selected="false" data-case="3" data-image="images/hero-main.webp">
+            <span class="case-thumb__img" style="background-image:url('images/hero-main.webp')"></span>
+            <span class="case-thumb__label" data-i18n="caseTab4">Smart City Hub</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ECOSYSTEM (NEUTRAL WHITE) ================= -->
+    <section class="ecosystem" id="ecosystem" data-nav-section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <p class="eyebrow" data-i18n="ecoEyebrow">ECOSYSTEM</p>
+            <h2 data-i18n-html="ecoTitle">Building Together, <em>Going Further</em></h2>
+          </div>
+          <p class="section-head__desc" data-i18n="ecoDesc">We work with technology providers, delivery partners and market collaborators to expand what intelligent web experiences can achieve.</p>
+        </div>
+        <div class="eco-grid">
+          <article class="eco-item reveal">
+            <span class="eco-item__num">01</span>
+            <h3 data-i18n="eco1Title">Technology Collaboration</h3>
+            <p data-i18n="eco1Desc">Model, cloud and infrastructure integration for flexible deployment.</p>
+          </article>
+          <article class="eco-item reveal">
+            <span class="eco-item__num">02</span>
+            <h3 data-i18n="eco2Title">Product Co-Creation</h3>
+            <p data-i18n="eco2Desc">Joint industry modules built on shared data and agent standards.</p>
+          </article>
+          <article class="eco-item reveal">
+            <span class="eco-item__num">03</span>
+            <h3 data-i18n="eco3Title">Market &amp; Delivery</h3>
+            <p data-i18n="eco3Desc">Regional implementation partnerships with enablement and support.</p>
+          </article>
+        </div>
+        <div class="eco-cta reveal">
+          <button class="btn btn--dark" type="button" data-open-consult data-consult-topic="Ecosystem Partnership" data-i18n="becomePartner">Become a Partner</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT (PHOTO BAND) ================= -->
+    <section class="about" id="about" data-nav-section>
+      <div class="about__bg" style="background-image:url('images/campus-bluehour.webp')" aria-hidden="true"></div>
+      <div class="about__scrim" aria-hidden="true"></div>
+      <div class="container about__inner">
+        <div class="about__left reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="aboutEyebrow">ABOUT KUAIDIAN BUILDER</p>
+          <h2 data-i18n-html="aboutTitle">Engineering the <em>next generation</em> of digital presence</h2>
+          <p data-i18n="aboutBody">KuaiDian Builder is a website creation and data intelligence company serving public institutions and enterprises. Our teams bring product design, data engineering and AI research together to make complex digital delivery simple, reliable and adaptable.</p>
+        </div>
+        <div class="about__right reveal">
+          <a href="#contact" class="about-link"><span data-i18n="aboutLink1">Company Overview</span><span aria-hidden="true">→</span></a>
+          <a href="#contact" class="about-link"><span data-i18n="aboutLink2">Qualifications &amp; Recognition</span><span aria-hidden="true">→</span></a>
+          <a href="#contact" class="about-link"><span data-i18n="aboutLink3">Global Delivery Network</span><span aria-hidden="true">→</span></a>
+          <a href="#contact" class="about-link"><span data-i18n="aboutLink4">News &amp; Resources</span><span aria-hidden="true">→</span></a>
+          <a href="#contact" class="about-link"><span data-i18n="aboutLink5">Careers</span><span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ (NEUTRAL WHITE) ================= -->
+    <section class="faq" id="faq" data-nav-section>
+      <div class="container faq__inner">
+        <div class="faq__left reveal">
+          <p class="eyebrow" data-i18n="faqEyebrow">QUESTIONS</p>
+          <h2 data-i18n-html="faqTitle">Clarity before <em>you build</em></h2>
+          <p data-i18n="faqDesc">Answers to common questions about deployment, integration and governance.</p>
+        </div>
+        <div class="accordion reveal">
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false"><span data-i18n="faq1Q">Can KuaiDian Builder deploy in a private or isolated environment?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+            <div class="accordion__panel"><p data-i18n="faq1A">Yes. The platform supports flexible deployment models, including private cloud and isolated environments, so data and content remain under your organization's control.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false"><span data-i18n="faq2Q">How does the AI assistant work with existing content standards?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+            <div class="accordion__panel"><p data-i18n="faq2A">Agents operate within your configured master data, terminology and approval workflows, helping teams draft and structure content without bypassing governance.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false"><span data-i18n="faq3Q">Can we integrate third-party models and enterprise systems?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+            <div class="accordion__panel"><p data-i18n="faq3A">Model connectors and open service interfaces allow integration with your chosen models, identity providers, analytics tools and line-of-business systems.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false"><span data-i18n="faq4Q">What does a typical engagement start with?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+            <div class="accordion__panel"><p data-i18n="faq4A">We begin with a discovery session to map your channels, content governance needs and integration constraints, then outline a phased delivery plan.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA + INQUIRY FORM (PHOTO BAND) ================= -->
+    <section class="cta" id="contact" data-nav-section>
+      <div class="cta__bg" style="background-image:url('images/team-collab.webp')" aria-hidden="true"></div>
+      <div class="cta__scrim" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <div class="cta__copy reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="ctaEyebrow">START A CONVERSATION</p>
+          <h2 data-i18n-html="ctaTitle">Ready to Build Your Next <em>Intelligent Website?</em></h2>
+          <p data-i18n="ctaDesc">Tell us about your goals and we will outline a practical path from platform architecture to launch.</p>
+        </div>
+        <form class="inquiry-form reveal" id="inquiryForm" novalidate>
+          <h3 data-i18n="formTitle">Project Inquiry</h3>
+          <div class="form-row">
+            <label for="inqName" data-i18n="formName">Name</label>
+            <input id="inqName" name="name" type="text" required autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="form-row">
+            <label for="inqEmail" data-i18n="formEmail">Work Email</label>
+            <input id="inqEmail" name="email" type="email" required autocomplete="email" placeholder="name@company.com">
+          </div>
+          <div class="form-row">
+            <label for="inqTopic" data-i18n="formTopic">Area of Interest</label>
+            <select id="inqTopic" name="topic">
+              <option value="Site Studio" data-i18n="topic1">Site Studio &amp; Site Building</option>
+              <option value="Data Platform" data-i18n="topic2">Data Platform &amp; Governance</option>
+              <option value="AI Applications" data-i18n="topic3">AI Applications &amp; Agents</option>
+              <option value="Ecosystem Partnership" data-i18n="topic4">Ecosystem Partnership</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="inqMessage" data-i18n="formMessage">Brief</label>
+            <textarea id="inqMessage" name="message" rows="3" placeholder="What are you looking to build?"></textarea>
+          </div>
+          <button class="btn btn--accent btn--full" type="submit" data-i18n="formSubmit">Submit Inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (NEUTRAL LIGHT GRAY) ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand brand--dark">
+            <span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="brand__text">KUAIDIAN<span class="brand__light">Builder</span></span>
+          </a>
+          <p data-i18n="footerTagline">Data + AI web infrastructure for organizations building what comes next.</p>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h4 data-i18n="navProducts">Products</h4>
+            <a href="#products" data-i18n="pStudio">Kuaidian Site Studio</a>
+            <a href="#products" data-i18n="pDataOS">Data OS</a>
+            <a href="#products" data-i18n="pAppBuilder">Intelligent App Builder</a>
+            <a href="#products" data-i18n="pSearch">AI Search Insight</a>
+          </div>
+          <div>
+            <h4 data-i18n="navSolutions">Solutions</h4>
+            <a href="#capabilities" data-i18n="cap1Title">LLM &amp; Agents</a>
+            <a href="#capabilities" data-i18n="cap2Title">AI Data Governance</a>
+            <a href="#capabilities" data-i18n="cap3Title">Intelligent Analysis &amp; Decisions</a>
+            <a href="#capabilities" data-i18n="sGov">Government &amp; Public Sector</a>
+          </div>
+          <div>
+            <h4 data-i18n="footerResources">Resources</h4>
+            <a href="#cases" data-i18n="navCases">Cases</a>
+            <a href="#faq" data-i18n="footerFAQ">FAQ</a>
+            <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+          </div>
+          <div>
+            <h4 data-i18n="navAbout">About Us</h4>
+            <a href="#about" data-i18n="aboutLink1">Company Overview</a>
+            <a href="#about" data-i18n="aboutLink2">Qualifications &amp; Recognition</a>
+            <a href="#about" data-i18n="aboutLink3">Global Delivery Network</a>
+            <a href="#about" data-i18n="aboutLink5">Careers</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> KuaiDian Builder. All rights reserved.</span>
+        <span data-i18n="footerBuilt">Designed for the Data + AI era.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING RAIL ================= -->
+  <div class="float-rail" aria-label="Quick actions">
+    <button class="float-rail__consult" type="button" data-open-consult data-i18n="consultNow">Consult Now</button>
+    <button class="float-rail__circle" type="button" id="jumpContact" aria-label="Go to inquiry form">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </button>
+    <button class="float-rail__circle" type="button" id="backTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= SEARCH OVERLAY ================= -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search site">
+    <div class="search-overlay__box">
+      <div class="search-overlay__field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input type="search" id="searchInput" placeholder="Search products, solutions, cases..." aria-label="Search query">
+        <button type="button" id="searchClose" aria-label="Close search">✕</button>
+      </div>
+      <div class="search-overlay__results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- ================= CONSULT DRAWER ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="consult-drawer" id="consultDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <button class="consult-drawer__close" id="drawerClose" type="button" aria-label="Close consultation form">✕</button>
+    <p class="eyebrow" data-i18n="drawerEyebrow">TALK TO OUR TEAM</p>
+    <h2 id="drawerTitle" data-i18n="drawerTitle">Let's map your build</h2>
+    <p data-i18n="drawerDesc">Share a few details and we will follow up with a tailored outline.</p>
+    <form id="drawerForm" novalidate>
+      <div class="form-row">
+        <label for="drName" data-i18n="formName">Name</label>
+        <input id="drName" name="name" type="text" required autocomplete="name" placeholder="Your name">
+      </div>
+      <div class="form-row">
+        <label for="drEmail" data-i18n="formEmail">Work Email</label>
+        <input id="drEmail" name="email" type="email" required autocomplete="email" placeholder="name@company.com">
+      </div>
+      <div class="form-row">
+        <label for="drTopic" data-i18n="formTopic">Area of Interest</label>
+        <select id="drTopic" name="topic">
+          <option value="Site Studio" data-i18n="topic1">Site Studio &amp; Site Building</option>
+          <option value="Data Platform" data-i18n="topic2">Data Platform &amp; Governance</option>
+          <option value="AI Applications" data-i18n="topic3">AI Applications &amp; Agents</option>
+          <option value="Ecosystem Partnership" data-i18n="topic4">Ecosystem Partnership</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="drMessage" data-i18n="formMessage">Brief</label>
+        <textarea id="drMessage" name="message" rows="3" placeholder="What are you looking to build?"></textarea>
+      </div>
+      <button class="btn btn--accent btn--full" type="submit" data-i18n="formSubmit">Submit Inquiry</button>
+      <p class="form-status" id="drawerStatus" role="status" aria-live="polite"></p>
+    </form>
+  </aside>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jack-min-bot.github.io/site-myag6gtv/sitemap.xml
